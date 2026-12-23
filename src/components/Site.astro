@@ -1,0 +1,71 @@
+---
+import {lab,pi,url,phone,type Page} from '../content';
+import '../styles/site.css';
+interface Props {page:Page; description?:string}
+const {page,description=lab.home.intro} = Astro.props;
+const title = lab.pages[page];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="description" content={description}/>
+    <meta name="robots" content="noindex,nofollow"/>
+    <title>{title} | {lab.name} at {lab.affiliation}</title>
+    <style is:inline>
+      @font-face{font-family:Book;src:url("./fonts/source-serif-4.woff2");font-weight:200 900;font-display:swap}
+      @font-face{font-family:Book;src:url("./fonts/italic.woff2");font-weight:200 900;font-style:italic;font-display:swap}
+      @font-face{font-family:Sans;src:url("./fonts/source-sans-3.woff2");font-weight:200 900;font-display:swap}
+    </style>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap masthead">
+      <a class="brand" href={url('index')}>
+        <svg viewBox="0 0 54 60" width="49" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M5 10Q18 19 25 33Q29 15 26 3M27 19L36 9L37 4M31 15L32 7M18 22L17 12L12 5M9 18L15 19M24 29Q16 27 6 28L2 24M12 28L5 33M26 32Q32 24 47 19M38 23L43 12M42 21L51 24M28 33Q40 34 48 41M38 35L49 32M26 37Q30 44 27 57M28 48L36 54M23 36L11 45L9 53M17 41L6 41"/>
+          <path fill="currentColor" d="M18 24Q26 34 28 21Q26 33 39 24Q22 35 37 35Q25 33 29 45Q24 34 16 42Q29 31 12 28Q25 32 18 24Z"/>
+          <circle cx="25" cy="33" r="2" fill="var(--paper)"/>
+        </svg>
+        <span><span class="brand-name">{lab.name}</span><span class="note">Placeholder logo</span></span>
+      </a>
+      <button hidden type="button" aria-expanded="false" aria-controls="links">Menu</button>
+      <nav id="links" aria-label="Main">
+        {Object.entries(lab.pages).map(([key,label]) => <a href={url(key as Page)} aria-current={key===page?'page':undefined}>{label}</a>)}
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      {page!=='index' && <div class="page-title"><p class="byline">{lab.institution}</p><h1>{title}</h1></div>}
+      <slot/>
+    </main>
+    <footer class="wrap">
+      <div><a class="foot-name" href={url('index')}>{lab.name}</a><br/>{lab.institution}</div>
+      <address>{lab.address[0]}<br/>{lab.address[1]}</address>
+      <div>
+        {page!=='contact' && <><a href={'mailto:'+pi.email}>{pi.email}</a><br/></>}
+        Lab <a href={phone(lab.labPhone)}>{lab.labPhone}</a>
+        {page==='contact' && <><br/>PI office <a href={phone(lab.officePhone)}>{lab.officePhone}</a></>}
+      </div>
+    </footer>
+    <script is:inline>
+      const header=document.querySelector('header');
+      const menu=header.querySelector('button');
+      menu.hidden=false;
+      header.classList.add('interactive');
+      const toggle=open=>{
+        header.classList.toggle('open',open);
+        menu.setAttribute('aria-expanded',String(open));
+        menu.textContent=open?'Close ×':'Menu ☰';
+      };
+      toggle(false);
+      menu.addEventListener('click',()=>toggle(!header.classList.contains('open')));
+      document.addEventListener('keydown',e=>{
+        if(e.key==='Escape' && header.classList.contains('open')){toggle(false);menu.focus()}
+      });
+      for(const event of ['click','focusin']){
+        document.addEventListener(event,e=>{if(!header.contains(e.target)) toggle(false)});
+      }
+    </script>
+  </body>
+</html>

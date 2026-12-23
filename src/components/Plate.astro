@@ -1,0 +1,8 @@
+---
+interface Props {image:{src:string;alt:string;caption:string;placeholder?:boolean};hero?:boolean}
+const {image,hero=false}=Astro.props;
+---
+<figure class:list={['plate',{hero,illustration:image.placeholder}]}>
+  <img src={'./images/'+image.src} alt={image.alt} width={hero?1440:900} height={hero?960:600} loading={hero?'eager':'lazy'} />
+  <figcaption>{image.caption}{image.placeholder && ' · AI illustration placeholder'}</figcaption>
+</figure>

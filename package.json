@@ -1,0 +1,21 @@
+{
+  "name": "nutritional-neuropharmacology-lab",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "npm run build && node tests/check.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-sans-3": "^5.3.2",
+    "@fontsource-variable/source-serif-4": "^5.3.2",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.3",
+    "tailwindcss": "4.3.5"
+  }
+}

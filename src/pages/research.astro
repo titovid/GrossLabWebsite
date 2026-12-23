@@ -1,0 +1,17 @@
+---
+import Site from '../components/Site.astro';
+import Plate from '../components/Plate.astro';
+import {lab,url} from '../content';
+---
+<Site page="research" description={lab.research}>
+  <p class="intro">{lab.research}</p>
+  {lab.approaches.map(a=>
+    <section id={a.id} tabindex="-1" class="row research">
+      <Plate image={a.image}/>
+      <div><h2>{a.title}</h2>
+        {a.details.map(p=><p>{p}</p>)}
+      </div>
+    </section>
+  )}
+  <div class="closing"><p>{lab.goal}</p><a class="ink-link" href={url('current-projects')}>Explore current projects →</a></div>
+</Site>

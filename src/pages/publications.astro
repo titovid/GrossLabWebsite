@@ -1,0 +1,26 @@
+---
+import Site from '../components/Site.astro';
+import {papers} from '../content';
+const sections=[{name:'Research and collaborations',earlier:false},{name:'Selected earlier publications',earlier:true}];
+---
+<Site page="publications" description="Articles by Joshua D. Gross and colleagues, including studies of ghrelin receptor signaling and pharmacology.">
+  <p class="note mb-7">Placeholder · Lab and collaboration labels are provisional pending review.</p>
+  {sections.map(section=>{
+    const selection=papers.filter(p=>(p.group==='earlier')===section.earlier);
+    const years=[...new Set(selection.map(p=>p.date.slice(0,4)))];
+    return selection.length>0 && <section>
+      <h2 class:list={[section.earlier?'earlier':'sr-only']}>{section.name}</h2>
+      {years.map(year=><section class="row year">
+        <h3>{year}</h3>
+        <div>{selection.filter(p=>p.date.startsWith(year)).map(p=>
+          <article class="paper" id={p.doi.split('/').pop()}>
+            <p class="note">{p.group==='lab'?'Lab publication':p.group==='collaboration'?'Collaboration':'Earlier work'} · {p.type}</p>
+            <h4><a href={'https://doi.org/'+p.doi}>{p.title} <span aria-hidden="true">↗</span></a></h4>
+            <p class="authors">{p.authors}</p>
+            <p><i>{p.journal}</i> {p.citation} ({year})</p>
+          </article>)}
+        </div>
+      </section>)}
+    </section>
+  })}
+</Site>

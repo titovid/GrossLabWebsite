@@ -1,0 +1,25 @@
+---
+import Site from '../components/Site.astro';
+import {current,papers,people,url} from '../content';
+---
+<Site page="current-projects" description={current.map(p=>p.title).join(' · ')}>
+  {current.map((project,i)=>{
+    const researchers=people.filter(person=>(project.researchers as string[]).includes(person.id));
+    const related=papers.filter(p=>(project.publications as string[]).includes(p.doi));
+    const figures=project.images as {src:string;alt:string;caption:string}[];
+    return <article id={project.id} class="row project">
+      <div class="margin-text">
+        <span class="number">Project {i+1}</span>
+        {figures.map(image=><figure><img src={'./images/'+image.src} alt={image.alt}/><figcaption>{image.caption}</figcaption></figure>)}
+        {!figures.length && <p class="note">Placeholder · Figure pending</p>}
+      </div>
+      <div><h2>{project.title}</h2>
+        <p class="question">{project.question}</p>
+        <p>{project.summary}</p>
+        {project.description && <p>{project.description}</p>}
+        {researchers.length? <p>Researchers {researchers.map(m=><a class="mr-3" href={url('people')+'#'+m.id}>{m.name}</a>)}</p>:<p class="note">Placeholder · Research team to be confirmed</p>}
+        {related.map(p=><a class="ink-link" href={url('publications')+'#'+p.doi.split('/').pop()}>Related paper · {p.authors.split(' ')[0]} et al. ({p.date.slice(0,4)}) →</a>)}
+      </div>
+    </article>
+  })}
+</Site>

@@ -1,0 +1,149 @@
+[
+  {
+    "id": "gross",
+    "name": "Joshua D. Gross, PhD",
+    "role": "Assistant Professor of Nutritional Sciences and Biobehavioral Health",
+    "group": "Principal investigator",
+    "status": "active",
+    "order": 10,
+    "bio": "Dr. Gross is a neuropharmacologist whose research interests span GPCR signaling, nutritional neuroscience, neuroendocrine physiology, and preclinical drug discovery.\n\nHe earned his BS in Psychology from James Madison University in 2014 and his PhD in Cellular and Integrative Physiology from West Virginia University in 2019. He completed postdoctoral training in Dr. Marc Caron's laboratory at Duke University before establishing his research laboratory at Penn State in August 2023.",
+    "interests": "",
+    "email": "jdg6119@psu.edu",
+    "links": {
+      "Faculty profile": "https://hhd.psu.edu/contact/joshua-gross",
+      "ORCID": "https://orcid.org/0000-0002-0925-6331"
+    },
+    "photo": "",
+    "pending": ""
+  },
+  {
+    "id": "talukder",
+    "name": "M. A. Hassan Talukder",
+    "role": "Senior Research Technologist III",
+    "group": "Research staff",
+    "status": "active",
+    "order": 20,
+    "bio": "Hassan supports research examining molecular mechanisms involved in food reward and metabolic dysregulation.",
+    "interests": "",
+    "email": "mxt326@psu.edu",
+    "links": {
+      "Penn State profile": "https://hhd.psu.edu/contact/m-hassan-talukder"
+    },
+    "photo": "",
+    "pending": "Current membership unconfirmed"
+  },
+  {
+    "id": "balfe",
+    "name": "Elsa M. Balfe",
+    "role": "Graduate Researcher",
+    "group": "Graduate students",
+    "status": "active",
+    "order": 30,
+    "bio": "Elsa is the first author of the lab’s 2026 Molecular Pharmacology paper on the L149P variant of the ghrelin receptor.",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": ""
+  },
+  {
+    "id": "sency",
+    "name": "Jade A. Sency",
+    "role": "Graduate Researcher",
+    "group": "Graduate students",
+    "status": "active",
+    "order": 40,
+    "bio": "Jade earned a BS in Biomedical Engineering from Penn State. Her research interests include drug development, molecular pharmacology, integrative physiology, and metabolic disease.",
+    "interests": "",
+    "email": "",
+    "links": {
+      "Penn State profile": "https://hhd.psu.edu/contact/jade-sency"
+    },
+    "photo": "",
+    "pending": ""
+  },
+  {
+    "id": "maya-grad",
+    "name": "Maya",
+    "role": "Graduate Researcher",
+    "group": "Graduate students",
+    "status": "active",
+    "order": 50,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Full name and biography pending"
+  },
+  {
+    "id": "vidal",
+    "name": "Tito Vidal",
+    "role": "Undergraduate Researcher",
+    "group": "Undergraduate researchers",
+    "status": "active",
+    "order": 60,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Roster and biography pending confirmation"
+  },
+  {
+    "id": "rana",
+    "name": "Rana P.",
+    "role": "Undergraduate Researcher",
+    "group": "Undergraduate researchers",
+    "status": "active",
+    "order": 70,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Full name and membership pending confirmation"
+  },
+  {
+    "id": "eric",
+    "name": "Eric",
+    "role": "Undergraduate Researcher",
+    "group": "Undergraduate researchers",
+    "status": "active",
+    "order": 80,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Full name and membership pending confirmation"
+  },
+  {
+    "id": "maya-undergrad",
+    "name": "Maya",
+    "role": "Undergraduate Researcher",
+    "group": "Undergraduate researchers",
+    "status": "active",
+    "order": 90,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Full name and membership pending confirmation"
+  },
+  {
+    "id": "victoria",
+    "name": "Victoria",
+    "role": "",
+    "group": "Lab alumni",
+    "status": "alumni",
+    "order": 100,
+    "bio": "",
+    "interests": "",
+    "email": "",
+    "links": {},
+    "photo": "",
+    "pending": "Full name and alumni status pending confirmation"
+  }
+]

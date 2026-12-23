@@ -1,0 +1,72 @@
+[
+  {
+    "doi": "10.1016/j.tips.2026.08.015",
+    "title": "Bias from within: intracellular allosterism and the ICL2 hub",
+    "authors": "Zhou Y, Long A, Gross JD, Barak LS, Kahsai AW",
+    "journal": "Trends in Pharmacological Sciences",
+    "date": "2026-10",
+    "citation": "47(10), 1155–1170",
+    "group": "collaboration",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.1016/j.molpha.2026.100119",
+    "title": "Rare variant in intracellular loop-2 alters the spatial distribution and transducer coupling selectivity of the ghrelin receptor",
+    "authors": "Balfe EM, Torbey A, Stepniewski TM, Zhou Y, Kohlenbach L, Sency JA, Inoue A, Slosky LM, Selent J, Barak LS, Gross JD",
+    "journal": "Molecular Pharmacology",
+    "date": "2026-04",
+    "citation": "108(4), 100119",
+    "group": "lab",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.3390/ijms262411993",
+    "title": "Functional Variation in RGS12 Should Not Preclude Methylphenidate Use in Bipolar Disorder with Established Mood Stabilization: Preclinical Evidence",
+    "authors": "Agogo-Mawuli PS, Gross JD, Setola V, Gall BJ, Siderovski DP",
+    "journal": "International Journal of Molecular Sciences",
+    "date": "2025-12-12",
+    "citation": "26(24), 11993",
+    "group": "collaboration",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.1038/s41586-023-06436-3",
+    "title": "Platelet factors attenuate inflammation and rescue cognition in ageing",
+    "authors": "Schroer AB, Ventura PB, Sucharov J, Misra R, Chui MKK, Bieri G, Horowitz AM, Smith LK, Encabo K, Tenggara I, Couthouis J, Gross JD, Chan JM, Luke A, Villeda SA",
+    "journal": "Nature",
+    "date": "2023-08-16",
+    "citation": "620(7976), 1071–1079",
+    "group": "earlier",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.1016/j.tem.2022.12.001",
+    "title": "Ghrelin receptor signaling in health and disease: a biased view",
+    "authors": "Gross JD, Zhou Y, Barak LS, Caron MG",
+    "journal": "Trends in Endocrinology & Metabolism",
+    "date": "2023-02",
+    "citation": "34(2), 106–118",
+    "group": "earlier",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.1038/s41598-022-24740-2",
+    "title": "Establishment of multi-stage intravenous self-administration paradigms in mice",
+    "authors": "Slosky LM, Pires A, Bai Y, Clark NB, Hauser ER, Gross JD, Porkka F, Zhou Y, Chen X, Pogorelov VM, Toth K, Wetsel WC, Barak LS, Caron MG",
+    "journal": "Scientific Reports",
+    "date": "2022-12-11",
+    "citation": "12(1), 21422",
+    "group": "earlier",
+    "type": "Journal article"
+  },
+  {
+    "doi": "10.1073/pnas.2112397119",
+    "title": "Discovery of a functionally selective ghrelin receptor (GHSR1a) ligand for modulating brain dopamine",
+    "authors": "Gross JD, Kim DW, Zhou Y, Jansen D, Slosky LM, Clark NB, Ray CR, Hu X, Southall N, Wang A, Xu X, Barnaeva E, Wetsel WC, Ferrer M, Marugan JJ, Caron MG, Barak LS, Toth K",
+    "journal": "Proceedings of the National Academy of Sciences",
+    "date": "2022-03-03",
+    "citation": "119(10), e2112397119",
+    "group": "earlier",
+    "type": "Journal article"
+  }
+]

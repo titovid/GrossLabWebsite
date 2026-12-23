@@ -1,0 +1,31 @@
+---
+import Site from '../components/Site.astro';
+import {lab,pi,people,url,current} from '../content';
+---
+<Site page="people" description={'Meet '+pi.name+' and the research team at Penn State.'}>
+  <p class="note mb-7">Placeholder · The roster is incomplete. Unconfirmed entries are marked below.</p>
+  {lab.groups.map(group=>{
+    const members=people.filter(m=>(m.status==='alumni'?'Lab alumni':m.group)===group);
+    return members.length>0 && <section class="row roster">
+      <h2>{group}</h2>
+      <div>{members.map(m=>
+        <article class:list={['person',{principal:m.id===pi.id}]} id={m.id}>
+          {m.photo?<img src={'./images/'+m.photo} alt={m.name}/>:<div class="portrait note">Photo<br/>placeholder</div>}
+          <div>
+            <h3>{m.name}</h3>
+            {m.pending && <p class="note">Placeholder · {m.pending}</p>}
+            {m.role && <p class="role">{m.role}</p>}
+            {m.bio.split('\n\n').filter(Boolean).map(p=><p>{p}</p>)}
+            {m.interests && <p>{m.interests}</p>}
+            <div class="links flex flex-wrap gap-x-5 gap-y-1">
+              {m.email && <a href={'mailto:'+m.email}>{m.email}</a>}
+              {Object.entries(m.links).map(([text,href])=><a href={href}>{text} ↗</a>)}
+              {current.filter(p=>(p.researchers as string[]).includes(m.id)).map(p=><a href={url('current-projects')+'#'+p.id}>{p.title}</a>)}
+            </div>
+          </div>
+        </article>)}
+      </div>
+    </section>
+  })}
+  <a href={url('contact')} class="ink-link">Interested in joining the lab? →</a>
+</Site>

@@ -1,0 +1,11 @@
+---
+import Site from '../components/Site.astro';
+import {pi} from '../content';
+import recruitment from '../data/recruitment.json';
+const contactName = pi.name.split(',')[0];
+---
+<Site page="contact" description={'Contact '+pi.name+' about undergraduate and graduate research or collaborations at Penn State.'}>
+  <p class="intro contact">
+    {recruitment.message} <span class="whitespace-nowrap">Dr. {contactName}</span> at <a href={'mailto:'+pi.email}>{pi.email}</a>.
+  </p>
+</Site>

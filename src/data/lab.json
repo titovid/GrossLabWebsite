@@ -1,0 +1,72 @@
+{
+  "name": "Nutritional Neuropharmacology Lab",
+  "institution": "The Pennsylvania State University",
+  "affiliation": "Penn State",
+  "address": [
+    "216 Chandlee Laboratory",
+    "University Park, PA 16802"
+  ],
+  "labPhone": "814-863-3919",
+  "officePhone": "814-865-2783",
+  "pi": "gross",
+  "pages": {
+    "index": "Home",
+    "research": "Research",
+    "current-projects": "Current Projects",
+    "people": "People",
+    "publications": "Publications",
+    "contact": "Contact / Join Us"
+  },
+  "groups": [
+    "Principal investigator",
+    "Research staff",
+    "Graduate students",
+    "Undergraduate researchers",
+    "Lab alumni"
+  ],
+  "home": {
+    "intro": "Our research examines the molecular mechanisms linking G protein-coupled receptor signaling to feeding behavior and metabolic health.",
+    "image": {
+      "src": "hero.webp",
+      "alt": "Blue ink illustration of neurons with branching connections",
+      "caption": "Neurons",
+      "placeholder": true
+    }
+  },
+  "research": "We study how hormones such as ghrelin act on receptors, the proteins that let cells respond to signals. We can watch those responses in cells and then ask how they relate to eating and metabolism in mice.",
+  "goal": "We hope this work will help researchers develop medicines and dietary interventions for metabolic disease and eating disorders with fewer unwanted effects.",
+  "approaches": [
+    {
+      "id": "cell",
+      "title": "Cell-based research",
+      "link": "Explore cell studies",
+      "image": {
+        "src": "cell.webp",
+        "alt": "Illustrated cross section of an animal cell",
+        "caption": "Animal cell",
+        "placeholder": true
+      },
+      "summary": "In cultured cells, we study how hormones activate receptors and how those receptors move within the cell.",
+      "details": [
+        "We focus on G protein-coupled receptors (GPCRs), including the ghrelin receptor. A single receptor can activate several pathways. We ask why some molecules favor one pathway over another, a phenomenon called biased signaling.",
+        "We use bioluminescence resonance energy transfer (BRET) assays to study signaling through G proteins and β-arrestins. We also examine how genetic variants change receptor location and function."
+      ]
+    },
+    {
+      "id": "mouse",
+      "title": "Mouse-based research",
+      "link": "Explore mouse studies",
+      "image": {
+        "src": "mouse.webp",
+        "alt": "An illustrated laboratory mouse in profile",
+        "caption": "Laboratory mouse",
+        "placeholder": true
+      },
+      "summary": "In mice, we study how changes in receptor signaling affect food preference, motivation to eat, and metabolism.",
+      "details": [
+        "Genetically engineered mouse models help us connect a change in receptor function with a change in behavior. We study feeding patterns and dietary preferences alongside measures of metabolic physiology.",
+        "We are particularly interested in how ghrelin interacts with dopamine signaling in the brain. This work asks how hunger and the rewarding qualities of food influence the motivation to eat."
+      ]
+    }
+  ]
+}

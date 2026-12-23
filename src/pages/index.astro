@@ -1,0 +1,24 @@
+---
+import Site from '../components/Site.astro';
+import Plate from '../components/Plate.astro';
+import {lab,url} from '../content';
+const {home,approaches}=lab;
+---
+<Site page="index">
+  <div class="opening">
+    <h1>{lab.name}</h1>
+    <p class="byline">{lab.institution}</p>
+    <p class="lead">{home.intro.split(/(G protein-coupled)/).map((part,i) =>
+        i % 2 ? <span class="whitespace-nowrap">{part}</span> : part
+      )}</p>
+    <Plate image={home.image} hero/>
+  </div>
+  <section class="approaches grid md:grid-cols-2" aria-label="Our approaches">
+    {approaches.map(a=><article>
+      <Plate image={a.image}/>
+      <div><h2>{a.title}</h2><p>{a.summary}</p>
+        <a class="ink-link" href={url('research')+'#'+a.id}>{a.link} <span aria-hidden="true">→</span></a>
+      </div>
+    </article>)}
+  </section>
+</Site>

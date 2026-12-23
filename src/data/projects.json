@@ -1,0 +1,56 @@
+[
+  {
+    "id": "mouse-models",
+    "title": "Genetically Engineered Ghrelin Receptor Models",
+    "question": "How does altering ghrelin receptor signaling affect metabolism and feeding behavior?",
+    "summary": "We study mice with genetic changes in the ghrelin receptor (GHSR). By examining how the altered receptor works and how the mice eat, we can connect differences in signaling to changes in feeding and metabolism.",
+    "description": "",
+    "categories": [
+      "mouse"
+    ],
+    "researchers": [],
+    "images": [],
+    "publications": [],
+    "status": "current"
+  },
+  {
+    "id": "ligands",
+    "title": "Targeted Ghrelin Receptor Drug Discovery",
+    "question": "Can pharmacological compounds selectively target beneficial ghrelin receptor signaling pathways?",
+    "summary": "The ghrelin receptor can send several signals inside a cell. We study compounds that favor one signal over another or change how the receptor responds to ghrelin. We want to know whether that selectivity could help guide the design of new medicines.",
+    "description": "",
+    "categories": [],
+    "researchers": [],
+    "images": [],
+    "publications": [],
+    "status": "current"
+  },
+  {
+    "id": "variants",
+    "title": "Genetic Variants in Metabolic Receptors",
+    "question": "How do naturally occurring receptor mutations influence intracellular signaling and receptor trafficking?",
+    "summary": "We study naturally occurring genetic differences in receptors that respond to hormones and nutrients. One example is L149P, a rare variant of the ghrelin receptor. We examined where this receptor goes inside a cell and which signaling partners it engages.",
+    "description": "",
+    "categories": [
+      "cell"
+    ],
+    "researchers": [],
+    "images": [],
+    "publications": [
+      "10.1016/j.molpha.2026.100119"
+    ],
+    "status": "current"
+  },
+  {
+    "id": "food-reward",
+    "title": "Ghrelin, Dopamine, and Food Reward",
+    "question": "How do ghrelin and dopamine receptor systems interact to regulate food reward?",
+    "summary": "What makes us willing to work for food? We study how signals from ghrelin and dopamine receptors influence each other. We want to understand how that interaction relates to food motivation and metabolism.",
+    "description": "",
+    "categories": [],
+    "researchers": [],
+    "images": [],
+    "publications": [],
+    "status": "current"
+  }
+]
